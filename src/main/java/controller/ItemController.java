@@ -5,6 +5,7 @@ import com.example.itemapi.service.ItemService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
+@CrossOrigin(origins = "*")   // <<< ADD THIS LINE
 @RestController
 @RequestMapping("/api/items")
 public class ItemController {
